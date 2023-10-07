@@ -1,0 +1,3 @@
+Bienvenido a la Wiki de Evidencia-ComputacionEnJava!
+
+La aplicación trata sobre un sistema que guarda la información de un consultorio clínico, en el cual se guardan los doctores que atienden ahí y su especialidad, como pacientes y las citas correspondientes. Todo esto guardado en un archivo de texto por el cual para acceder el sistema esta diseñado para que solo se pueda acceder con un usuario y contraseña. 
