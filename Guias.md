@@ -1,0 +1,1 @@
+Guía para poder configurar, ejecutar y crear un Jar ejecutable desde el código almacenado en el repositorio
