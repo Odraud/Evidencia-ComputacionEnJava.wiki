@@ -1,0 +1,1 @@
+![Diagrama de flujo](https://app.gemoo.com/share/image-annotation/569133981469794304?codeId=Mp1xYZAAaJQrJ&origin=imageurlgenerator)
